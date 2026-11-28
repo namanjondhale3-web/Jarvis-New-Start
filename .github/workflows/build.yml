@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -q Jarvis-v2.zip
+        run: unzip -q Jarvis-v3.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
